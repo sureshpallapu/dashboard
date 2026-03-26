@@ -1,0 +1,1846 @@
+<html>
+  <head>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-light p-5">
+    <h1 class="display-4 text-center mb-5">PnL Intelligence Dashboard</h1>
+    <div class="container">
+      <div class="card mb-4 shadow-sm">
+        <div class="card-header">
+          <h4>
+            Channel-level Contribution Margin (CM1 & CM2) Profitability Analysis
+          </h4>
+        </div>
+        <div class="card-body">
+          <div class="row">
+            <div class="col-md-8">
+              <div>
+                <script>
+                  window.PlotlyConfig = { MathJaxConfig: "local" };
+                </script>
+                
+                <iframe src="https://cdn.plot.ly/plotly-2.35.2.min.js" width="100%" height="800px"></iframe>
+                <div
+                  id="b350a3f6-a3b7-4502-9c6d-7d2a1d50f29b"
+                  class="plotly-graph-div"
+                  style="height: 100%; width: 100%"> </div>
+                </div>
+                <script>
+                  window.PLOTLYENV = window.PLOTLYENV || {};
+                  if (
+                    document.getElementById(
+                      "b350a3f6-a3b7-4502-9c6d-7d2a1d50f29b",
+                    )
+                  ) {
+                    Plotly.newPlot(
+                      "b350a3f6-a3b7-4502-9c6d-7d2a1d50f29b",
+                      [
+                        {
+                          alignmentgroup: "True",
+                          hovertemplate:
+                            "Margin_Type=CM1 %\u003cbr\u003eSales Channel=%{x}\u003cbr\u003eMargin (%)=%{y}\u003cextra\u003e\u003c\u002fextra\u003e",
+                          legendgroup: "CM1 %",
+                          marker: { color: "#636efa", pattern: { shape: "" } },
+                          name: "CM1 %",
+                          offsetgroup: "CM1 %",
+                          orientation: "v",
+                          showlegend: true,
+                          textposition: "auto",
+                          x: [
+                            "D2C",
+                            "EBO",
+                            "Flipkart OR",
+                            "Flipkart PPMP",
+                            "MBO",
+                            "Myntra OR",
+                            "Myntra PPMP",
+                            "Others",
+                            "Pantaloons",
+                            "Shopper Stop",
+                            "Shopper stop",
+                            "pantaloons",
+                          ],
+                          xaxis: "x",
+                          y: [
+                            31.91138830569412, 3.8201190829558316,
+                            47.24153241577106, -1.3265954359957108,
+                            13.959835376628849, 18.54575584693209,
+                            8.157507949855717, -64.51700010470005,
+                            2.4338707792874796, 2.9983907304783135,
+                            2.9052080591275553, 2.3064963163063203,
+                          ],
+                          yaxis: "y",
+                          type: "bar",
+                        },
+                        {
+                          alignmentgroup: "True",
+                          hovertemplate:
+                            "Margin_Type=CM2 %\u003cbr\u003eSales Channel=%{x}\u003cbr\u003eMargin (%)=%{y}\u003cextra\u003e\u003c\u002fextra\u003e",
+                          legendgroup: "CM2 %",
+                          marker: { color: "#EF553B", pattern: { shape: "" } },
+                          name: "CM2 %",
+                          offsetgroup: "CM2 %",
+                          orientation: "v",
+                          showlegend: true,
+                          textposition: "auto",
+                          x: [
+                            "D2C",
+                            "EBO",
+                            "Flipkart OR",
+                            "Flipkart PPMP",
+                            "MBO",
+                            "Myntra OR",
+                            "Myntra PPMP",
+                            "Others",
+                            "Pantaloons",
+                            "Shopper Stop",
+                            "Shopper stop",
+                            "pantaloons",
+                          ],
+                          xaxis: "x",
+                          y: [
+                            -25.333262422413057, 2.9860933008703223,
+                            16.34293931648694, -3.701666198529458,
+                            13.062625434282157, 16.108783618843926,
+                            5.708589747006895, -65.07908045068966,
+                            1.6123169647316367, 2.175405619222004,
+                            2.0713654961216514, 1.4777374325188508,
+                          ],
+                          yaxis: "y",
+                          type: "bar",
+                        },
+                      ],
+                      {
+                        template: {
+                          data: {
+                            barpolar: [
+                              {
+                                marker: {
+                                  line: { color: "white", width: 0.5 },
+                                  pattern: {
+                                    fillmode: "overlay",
+                                    size: 10,
+                                    solidity: 0.2,
+                                  },
+                                },
+                                type: "barpolar",
+                              },
+                            ],
+                            bar: [
+                              {
+                                error_x: { color: "#2a3f5f" },
+                                error_y: { color: "#2a3f5f" },
+                                marker: {
+                                  line: { color: "white", width: 0.5 },
+                                  pattern: {
+                                    fillmode: "overlay",
+                                    size: 10,
+                                    solidity: 0.2,
+                                  },
+                                },
+                                type: "bar",
+                              },
+                            ],
+                            carpet: [
+                              {
+                                aaxis: {
+                                  endlinecolor: "#2a3f5f",
+                                  gridcolor: "#C8D4E3",
+                                  linecolor: "#C8D4E3",
+                                  minorgridcolor: "#C8D4E3",
+                                  startlinecolor: "#2a3f5f",
+                                },
+                                baxis: {
+                                  endlinecolor: "#2a3f5f",
+                                  gridcolor: "#C8D4E3",
+                                  linecolor: "#C8D4E3",
+                                  minorgridcolor: "#C8D4E3",
+                                  startlinecolor: "#2a3f5f",
+                                },
+                                type: "carpet",
+                              },
+                            ],
+                            choropleth: [
+                              {
+                                colorbar: { outlinewidth: 0, ticks: "" },
+                                type: "choropleth",
+                              },
+                            ],
+                            contourcarpet: [
+                              {
+                                colorbar: { outlinewidth: 0, ticks: "" },
+                                type: "contourcarpet",
+                              },
+                            ],
+                            contour: [
+                              {
+                                colorbar: { outlinewidth: 0, ticks: "" },
+                                colorscale: [
+                                  [0.0, "#0d0887"],
+                                  [0.1111111111111111, "#46039f"],
+                                  [0.2222222222222222, "#7201a8"],
+                                  [0.3333333333333333, "#9c179e"],
+                                  [0.4444444444444444, "#bd3786"],
+                                  [0.5555555555555556, "#d8576b"],
+                                  [0.6666666666666666, "#ed7953"],
+                                  [0.7777777777777778, "#fb9f3a"],
+                                  [0.8888888888888888, "#fdca26"],
+                                  [1.0, "#f0f921"],
+                                ],
+                                type: "contour",
+                              },
+                            ],
+                            heatmapgl: [
+                              {
+                                colorbar: { outlinewidth: 0, ticks: "" },
+                                colorscale: [
+                                  [0.0, "#0d0887"],
+                                  [0.1111111111111111, "#46039f"],
+                                  [0.2222222222222222, "#7201a8"],
+                                  [0.3333333333333333, "#9c179e"],
+                                  [0.4444444444444444, "#bd3786"],
+                                  [0.5555555555555556, "#d8576b"],
+                                  [0.6666666666666666, "#ed7953"],
+                                  [0.7777777777777778, "#fb9f3a"],
+                                  [0.8888888888888888, "#fdca26"],
+                                  [1.0, "#f0f921"],
+                                ],
+                                type: "heatmapgl",
+                              },
+                            ],
+                            heatmap: [
+                              {
+                                colorbar: { outlinewidth: 0, ticks: "" },
+                                colorscale: [
+                                  [0.0, "#0d0887"],
+                                  [0.1111111111111111, "#46039f"],
+                                  [0.2222222222222222, "#7201a8"],
+                                  [0.3333333333333333, "#9c179e"],
+                                  [0.4444444444444444, "#bd3786"],
+                                  [0.5555555555555556, "#d8576b"],
+                                  [0.6666666666666666, "#ed7953"],
+                                  [0.7777777777777778, "#fb9f3a"],
+                                  [0.8888888888888888, "#fdca26"],
+                                  [1.0, "#f0f921"],
+                                ],
+                                type: "heatmap",
+                              },
+                            ],
+                            histogram2dcontour: [
+                              {
+                                colorbar: { outlinewidth: 0, ticks: "" },
+                                colorscale: [
+                                  [0.0, "#0d0887"],
+                                  [0.1111111111111111, "#46039f"],
+                                  [0.2222222222222222, "#7201a8"],
+                                  [0.3333333333333333, "#9c179e"],
+                                  [0.4444444444444444, "#bd3786"],
+                                  [0.5555555555555556, "#d8576b"],
+                                  [0.6666666666666666, "#ed7953"],
+                                  [0.7777777777777778, "#fb9f3a"],
+                                  [0.8888888888888888, "#fdca26"],
+                                  [1.0, "#f0f921"],
+                                ],
+                                type: "histogram2dcontour",
+                              },
+                            ],
+                            histogram2d: [
+                              {
+                                colorbar: { outlinewidth: 0, ticks: "" },
+                                colorscale: [
+                                  [0.0, "#0d0887"],
+                                  [0.1111111111111111, "#46039f"],
+                                  [0.2222222222222222, "#7201a8"],
+                                  [0.3333333333333333, "#9c179e"],
+                                  [0.4444444444444444, "#bd3786"],
+                                  [0.5555555555555556, "#d8576b"],
+                                  [0.6666666666666666, "#ed7953"],
+                                  [0.7777777777777778, "#fb9f3a"],
+                                  [0.8888888888888888, "#fdca26"],
+                                  [1.0, "#f0f921"],
+                                ],
+                                type: "histogram2d",
+                              },
+                            ],
+                            histogram: [
+                              {
+                                marker: {
+                                  pattern: {
+                                    fillmode: "overlay",
+                                    size: 10,
+                                    solidity: 0.2,
+                                  },
+                                },
+                                type: "histogram",
+                              },
+                            ],
+                            mesh3d: [
+                              {
+                                colorbar: { outlinewidth: 0, ticks: "" },
+                                type: "mesh3d",
+                              },
+                            ],
+                            parcoords: [
+                              {
+                                line: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                type: "parcoords",
+                              },
+                            ],
+                            pie: [{ automargin: true, type: "pie" }],
+                            scatter3d: [
+                              {
+                                line: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                marker: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                type: "scatter3d",
+                              },
+                            ],
+                            scattercarpet: [
+                              {
+                                marker: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                type: "scattercarpet",
+                              },
+                            ],
+                            scattergeo: [
+                              {
+                                marker: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                type: "scattergeo",
+                              },
+                            ],
+                            scattergl: [
+                              {
+                                marker: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                type: "scattergl",
+                              },
+                            ],
+                            scattermapbox: [
+                              {
+                                marker: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                type: "scattermapbox",
+                              },
+                            ],
+                            scatterpolargl: [
+                              {
+                                marker: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                type: "scatterpolargl",
+                              },
+                            ],
+                            scatterpolar: [
+                              {
+                                marker: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                type: "scatterpolar",
+                              },
+                            ],
+                            scatter: [
+                              {
+                                fillpattern: {
+                                  fillmode: "overlay",
+                                  size: 10,
+                                  solidity: 0.2,
+                                },
+                                type: "scatter",
+                              },
+                            ],
+                            scatterternary: [
+                              {
+                                marker: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                type: "scatterternary",
+                              },
+                            ],
+                            surface: [
+                              {
+                                colorbar: { outlinewidth: 0, ticks: "" },
+                                colorscale: [
+                                  [0.0, "#0d0887"],
+                                  [0.1111111111111111, "#46039f"],
+                                  [0.2222222222222222, "#7201a8"],
+                                  [0.3333333333333333, "#9c179e"],
+                                  [0.4444444444444444, "#bd3786"],
+                                  [0.5555555555555556, "#d8576b"],
+                                  [0.6666666666666666, "#ed7953"],
+                                  [0.7777777777777778, "#fb9f3a"],
+                                  [0.8888888888888888, "#fdca26"],
+                                  [1.0, "#f0f921"],
+                                ],
+                                type: "surface",
+                              },
+                            ],
+                            table: [
+                              {
+                                cells: {
+                                  fill: { color: "#EBF0F8" },
+                                  line: { color: "white" },
+                                },
+                                header: {
+                                  fill: { color: "#C8D4E3" },
+                                  line: { color: "white" },
+                                },
+                                type: "table",
+                              },
+                            ],
+                          },
+                          layout: {
+                            annotationdefaults: {
+                              arrowcolor: "#2a3f5f",
+                              arrowhead: 0,
+                              arrowwidth: 1,
+                            },
+                            autotypenumbers: "strict",
+                            coloraxis: {
+                              colorbar: { outlinewidth: 0, ticks: "" },
+                            },
+                            colorscale: {
+                              diverging: [
+                                [0, "#8e0152"],
+                                [0.1, "#c51b7d"],
+                                [0.2, "#de77ae"],
+                                [0.3, "#f1b6da"],
+                                [0.4, "#fde0ef"],
+                                [0.5, "#f7f7f7"],
+                                [0.6, "#e6f5d0"],
+                                [0.7, "#b8e186"],
+                                [0.8, "#7fbc41"],
+                                [0.9, "#4d9221"],
+                                [1, "#276419"],
+                              ],
+                              sequential: [
+                                [0.0, "#0d0887"],
+                                [0.1111111111111111, "#46039f"],
+                                [0.2222222222222222, "#7201a8"],
+                                [0.3333333333333333, "#9c179e"],
+                                [0.4444444444444444, "#bd3786"],
+                                [0.5555555555555556, "#d8576b"],
+                                [0.6666666666666666, "#ed7953"],
+                                [0.7777777777777778, "#fb9f3a"],
+                                [0.8888888888888888, "#fdca26"],
+                                [1.0, "#f0f921"],
+                              ],
+                              sequentialminus: [
+                                [0.0, "#0d0887"],
+                                [0.1111111111111111, "#46039f"],
+                                [0.2222222222222222, "#7201a8"],
+                                [0.3333333333333333, "#9c179e"],
+                                [0.4444444444444444, "#bd3786"],
+                                [0.5555555555555556, "#d8576b"],
+                                [0.6666666666666666, "#ed7953"],
+                                [0.7777777777777778, "#fb9f3a"],
+                                [0.8888888888888888, "#fdca26"],
+                                [1.0, "#f0f921"],
+                              ],
+                            },
+                            colorway: [
+                              "#636efa",
+                              "#EF553B",
+                              "#00cc96",
+                              "#ab63fa",
+                              "#FFA15A",
+                              "#19d3f3",
+                              "#FF6692",
+                              "#B6E880",
+                              "#FF97FF",
+                              "#FECB52",
+                            ],
+                            font: { color: "#2a3f5f" },
+                            geo: {
+                              bgcolor: "white",
+                              lakecolor: "white",
+                              landcolor: "white",
+                              showlakes: true,
+                              showland: true,
+                              subunitcolor: "#C8D4E3",
+                            },
+                            hoverlabel: { align: "left" },
+                            hovermode: "closest",
+                            mapbox: { style: "light" },
+                            paper_bgcolor: "white",
+                            plot_bgcolor: "white",
+                            polar: {
+                              angularaxis: {
+                                gridcolor: "#EBF0F8",
+                                linecolor: "#EBF0F8",
+                                ticks: "",
+                              },
+                              bgcolor: "white",
+                              radialaxis: {
+                                gridcolor: "#EBF0F8",
+                                linecolor: "#EBF0F8",
+                                ticks: "",
+                              },
+                            },
+                            scene: {
+                              xaxis: {
+                                backgroundcolor: "white",
+                                gridcolor: "#DFE8F3",
+                                gridwidth: 2,
+                                linecolor: "#EBF0F8",
+                                showbackground: true,
+                                ticks: "",
+                                zerolinecolor: "#EBF0F8",
+                              },
+                              yaxis: {
+                                backgroundcolor: "white",
+                                gridcolor: "#DFE8F3",
+                                gridwidth: 2,
+                                linecolor: "#EBF0F8",
+                                showbackground: true,
+                                ticks: "",
+                                zerolinecolor: "#EBF0F8",
+                              },
+                              zaxis: {
+                                backgroundcolor: "white",
+                                gridcolor: "#DFE8F3",
+                                gridwidth: 2,
+                                linecolor: "#EBF0F8",
+                                showbackground: true,
+                                ticks: "",
+                                zerolinecolor: "#EBF0F8",
+                              },
+                            },
+                            shapedefaults: { line: { color: "#2a3f5f" } },
+                            ternary: {
+                              aaxis: {
+                                gridcolor: "#DFE8F3",
+                                linecolor: "#A2B1C6",
+                                ticks: "",
+                              },
+                              baxis: {
+                                gridcolor: "#DFE8F3",
+                                linecolor: "#A2B1C6",
+                                ticks: "",
+                              },
+                              bgcolor: "white",
+                              caxis: {
+                                gridcolor: "#DFE8F3",
+                                linecolor: "#A2B1C6",
+                                ticks: "",
+                              },
+                            },
+                            title: { x: 0.05 },
+                            xaxis: {
+                              automargin: true,
+                              gridcolor: "#EBF0F8",
+                              linecolor: "#EBF0F8",
+                              ticks: "",
+                              title: { standoff: 15 },
+                              zerolinecolor: "#EBF0F8",
+                              zerolinewidth: 2,
+                            },
+                            yaxis: {
+                              automargin: true,
+                              gridcolor: "#EBF0F8",
+                              linecolor: "#EBF0F8",
+                              ticks: "",
+                              title: { standoff: 15 },
+                              zerolinecolor: "#EBF0F8",
+                              zerolinewidth: 2,
+                            },
+                          },
+                        },
+                        xaxis: {
+                          anchor: "y",
+                          domain: [0.0, 1.0],
+                          title: { text: "Sales Channel" },
+                        },
+                        yaxis: {
+                          anchor: "x",
+                          domain: [0.0, 1.0],
+                          title: { text: "Margin (%)" },
+                          ticksuffix: "%",
+                        },
+                        legend: {
+                          title: { text: "Margin_Type" },
+                          tracegroupgap: 0,
+                        },
+                        title: {
+                          text: "Channel-level Profitability Analysis (CM1 vs CM2 %)",
+                        },
+                        barmode: "group",
+                        hovermode: "x unified",
+                      },
+                      { responsive: true },
+                    );
+                  }
+                </script>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <p class="lead">
+                Top performer is Flipkart OR regarding CM2 efficiency. Others
+                reports the lowest CM2. Average CM2 across channels stands at
+                -2.71%.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card mb-4 shadow-sm">
+        <div class="card-header">
+          <h4>
+            Impact Analysis of Returns and Reverse Logistics Fees on Net Sales
+            Value
+          </h4>
+        </div>
+        <div class="card-body">
+          <div class="row">
+            <div class="col-md-8">
+              <div>
+                <script>
+                  window.PlotlyConfig = { MathJaxConfig: "local" };
+                </script>
+                
+                <iframe src="https://cdn.plot.ly/plotly-2.35.2.min.js"width="100%" height="800px"></iframe>
+                <div
+                  id="13a259b7-0fb8-4c5f-9512-2ef296e2a746"
+                  class="plotly-graph-div"
+                  style="height: 100%; width: 100%"
+                ></div>
+                <script>
+                  window.PLOTLYENV = window.PLOTLYENV || {};
+                  if (
+                    document.getElementById(
+                      "13a259b7-0fb8-4c5f-9512-2ef296e2a746",
+                    )
+                  ) {
+                    Plotly.newPlot(
+                      "13a259b7-0fb8-4c5f-9512-2ef296e2a746",
+                      [
+                        {
+                          alignmentgroup: "True",
+                          hovertemplate:
+                            "Impact Type=return_impact_pct\u003cbr\u003eMonth=%{x}\u003cbr\u003eImpact Percentage (%)=%{y}\u003cextra\u003e\u003c\u002fextra\u003e",
+                          legendgroup: "return_impact_pct",
+                          marker: { color: "#636efa", pattern: { shape: "" } },
+                          name: "return_impact_pct",
+                          offsetgroup: "return_impact_pct",
+                          orientation: "v",
+                          showlegend: true,
+                          textposition: "auto",
+                          x: [
+                            "2024-04-01T00:00:00",
+                            "2024-05-01T00:00:00",
+                            "2024-06-01T00:00:00",
+                            "2024-07-01T00:00:00",
+                            "2024-08-01T00:00:00",
+                            "2024-09-01T00:00:00",
+                            "2024-10-01T00:00:00",
+                            "2024-11-01T00:00:00",
+                            "2024-12-01T00:00:00",
+                            "2025-01-01T00:00:00",
+                            "2025-02-01T00:00:00",
+                            "2025-03-01T00:00:00",
+                            "2025-04-01T00:00:00",
+                            "2025-05-01T00:00:00",
+                            "2025-06-01T00:00:00",
+                            "2025-07-01T00:00:00",
+                            "2025-08-01T00:00:00",
+                            "2025-09-01T00:00:00",
+                            "2025-10-01T00:00:00",
+                            "2025-11-01T00:00:00",
+                            "2025-12-01T00:00:00",
+                            "2026-01-01T00:00:00",
+                            "2026-02-01T00:00:00",
+                            "2026-03-01T00:00:00",
+                          ],
+                          xaxis: "x",
+                          y: [
+                            30.104442513681967, 29.400978027995862,
+                            28.14388591239841, 27.843118163910656,
+                            26.077617489109656, 28.692751626329127,
+                            30.597792445828244, 35.76534907015151,
+                            31.574669661298643, 30.4570190683364,
+                            30.57541385650804, 32.668648556156114,
+                            32.20234358793697, 32.39360467580191,
+                            27.41869945437726, 31.18472971104202,
+                            28.866672510790593, 30.550890427639192,
+                            30.797727786195217, 34.82212847631427,
+                            27.9044297021594, 29.13411705776418,
+                            33.6296914614439, 0.0,
+                          ],
+                          yaxis: "y",
+                          type: "bar",
+                        },
+                        {
+                          alignmentgroup: "True",
+                          hovertemplate:
+                            "Impact Type=reverse_logistics_cost_pct\u003cbr\u003eMonth=%{x}\u003cbr\u003eImpact Percentage (%)=%{y}\u003cextra\u003e\u003c\u002fextra\u003e",
+                          legendgroup: "reverse_logistics_cost_pct",
+                          marker: { color: "#EF553B", pattern: { shape: "" } },
+                          name: "reverse_logistics_cost_pct",
+                          offsetgroup: "reverse_logistics_cost_pct",
+                          orientation: "v",
+                          showlegend: true,
+                          textposition: "auto",
+                          x: [
+                            "2024-04-01T00:00:00",
+                            "2024-05-01T00:00:00",
+                            "2024-06-01T00:00:00",
+                            "2024-07-01T00:00:00",
+                            "2024-08-01T00:00:00",
+                            "2024-09-01T00:00:00",
+                            "2024-10-01T00:00:00",
+                            "2024-11-01T00:00:00",
+                            "2024-12-01T00:00:00",
+                            "2025-01-01T00:00:00",
+                            "2025-02-01T00:00:00",
+                            "2025-03-01T00:00:00",
+                            "2025-04-01T00:00:00",
+                            "2025-05-01T00:00:00",
+                            "2025-06-01T00:00:00",
+                            "2025-07-01T00:00:00",
+                            "2025-08-01T00:00:00",
+                            "2025-09-01T00:00:00",
+                            "2025-10-01T00:00:00",
+                            "2025-11-01T00:00:00",
+                            "2025-12-01T00:00:00",
+                            "2026-01-01T00:00:00",
+                            "2026-02-01T00:00:00",
+                            "2026-03-01T00:00:00",
+                          ],
+                          xaxis: "x",
+                          y: [
+                            -0.47744542103282706, -0.6685353267687006,
+                            -0.771941786971034, -0.9072997676705058,
+                            -0.8858480091424481, -0.6295991900489035,
+                            -0.7992515470869636, -0.9151557661563599,
+                            -0.9067047027770402, -0.7903043503399692,
+                            -0.9460463564364884, -0.6805011326348134,
+                            -0.512978371549526, -0.6863506804963456,
+                            -0.9382497625069897, -1.1937613115595056,
+                            -1.4183592914327705, -1.343232479505991,
+                            -1.480010852279316, -2.5735111267177624,
+                            -1.9969743918106897, -1.46382664245396,
+                            -2.1441781371215467, 0.0,
+                          ],
+                          yaxis: "y",
+                          type: "bar",
+                        },
+                      ],
+                      {
+                        template: {
+                          data: {
+                            barpolar: [
+                              {
+                                marker: {
+                                  line: { color: "white", width: 0.5 },
+                                  pattern: {
+                                    fillmode: "overlay",
+                                    size: 10,
+                                    solidity: 0.2,
+                                  },
+                                },
+                                type: "barpolar",
+                              },
+                            ],
+                            bar: [
+                              {
+                                error_x: { color: "#2a3f5f" },
+                                error_y: { color: "#2a3f5f" },
+                                marker: {
+                                  line: { color: "white", width: 0.5 },
+                                  pattern: {
+                                    fillmode: "overlay",
+                                    size: 10,
+                                    solidity: 0.2,
+                                  },
+                                },
+                                type: "bar",
+                              },
+                            ],
+                            carpet: [
+                              {
+                                aaxis: {
+                                  endlinecolor: "#2a3f5f",
+                                  gridcolor: "#C8D4E3",
+                                  linecolor: "#C8D4E3",
+                                  minorgridcolor: "#C8D4E3",
+                                  startlinecolor: "#2a3f5f",
+                                },
+                                baxis: {
+                                  endlinecolor: "#2a3f5f",
+                                  gridcolor: "#C8D4E3",
+                                  linecolor: "#C8D4E3",
+                                  minorgridcolor: "#C8D4E3",
+                                  startlinecolor: "#2a3f5f",
+                                },
+                                type: "carpet",
+                              },
+                            ],
+                            choropleth: [
+                              {
+                                colorbar: { outlinewidth: 0, ticks: "" },
+                                type: "choropleth",
+                              },
+                            ],
+                            contourcarpet: [
+                              {
+                                colorbar: { outlinewidth: 0, ticks: "" },
+                                type: "contourcarpet",
+                              },
+                            ],
+                            contour: [
+                              {
+                                colorbar: { outlinewidth: 0, ticks: "" },
+                                colorscale: [
+                                  [0.0, "#0d0887"],
+                                  [0.1111111111111111, "#46039f"],
+                                  [0.2222222222222222, "#7201a8"],
+                                  [0.3333333333333333, "#9c179e"],
+                                  [0.4444444444444444, "#bd3786"],
+                                  [0.5555555555555556, "#d8576b"],
+                                  [0.6666666666666666, "#ed7953"],
+                                  [0.7777777777777778, "#fb9f3a"],
+                                  [0.8888888888888888, "#fdca26"],
+                                  [1.0, "#f0f921"],
+                                ],
+                                type: "contour",
+                              },
+                            ],
+                            heatmapgl: [
+                              {
+                                colorbar: { outlinewidth: 0, ticks: "" },
+                                colorscale: [
+                                  [0.0, "#0d0887"],
+                                  [0.1111111111111111, "#46039f"],
+                                  [0.2222222222222222, "#7201a8"],
+                                  [0.3333333333333333, "#9c179e"],
+                                  [0.4444444444444444, "#bd3786"],
+                                  [0.5555555555555556, "#d8576b"],
+                                  [0.6666666666666666, "#ed7953"],
+                                  [0.7777777777777778, "#fb9f3a"],
+                                  [0.8888888888888888, "#fdca26"],
+                                  [1.0, "#f0f921"],
+                                ],
+                                type: "heatmapgl",
+                              },
+                            ],
+                            heatmap: [
+                              {
+                                colorbar: { outlinewidth: 0, ticks: "" },
+                                colorscale: [
+                                  [0.0, "#0d0887"],
+                                  [0.1111111111111111, "#46039f"],
+                                  [0.2222222222222222, "#7201a8"],
+                                  [0.3333333333333333, "#9c179e"],
+                                  [0.4444444444444444, "#bd3786"],
+                                  [0.5555555555555556, "#d8576b"],
+                                  [0.6666666666666666, "#ed7953"],
+                                  [0.7777777777777778, "#fb9f3a"],
+                                  [0.8888888888888888, "#fdca26"],
+                                  [1.0, "#f0f921"],
+                                ],
+                                type: "heatmap",
+                              },
+                            ],
+                            histogram2dcontour: [
+                              {
+                                colorbar: { outlinewidth: 0, ticks: "" },
+                                colorscale: [
+                                  [0.0, "#0d0887"],
+                                  [0.1111111111111111, "#46039f"],
+                                  [0.2222222222222222, "#7201a8"],
+                                  [0.3333333333333333, "#9c179e"],
+                                  [0.4444444444444444, "#bd3786"],
+                                  [0.5555555555555556, "#d8576b"],
+                                  [0.6666666666666666, "#ed7953"],
+                                  [0.7777777777777778, "#fb9f3a"],
+                                  [0.8888888888888888, "#fdca26"],
+                                  [1.0, "#f0f921"],
+                                ],
+                                type: "histogram2dcontour",
+                              },
+                            ],
+                            histogram2d: [
+                              {
+                                colorbar: { outlinewidth: 0, ticks: "" },
+                                colorscale: [
+                                  [0.0, "#0d0887"],
+                                  [0.1111111111111111, "#46039f"],
+                                  [0.2222222222222222, "#7201a8"],
+                                  [0.3333333333333333, "#9c179e"],
+                                  [0.4444444444444444, "#bd3786"],
+                                  [0.5555555555555556, "#d8576b"],
+                                  [0.6666666666666666, "#ed7953"],
+                                  [0.7777777777777778, "#fb9f3a"],
+                                  [0.8888888888888888, "#fdca26"],
+                                  [1.0, "#f0f921"],
+                                ],
+                                type: "histogram2d",
+                              },
+                            ],
+                            histogram: [
+                              {
+                                marker: {
+                                  pattern: {
+                                    fillmode: "overlay",
+                                    size: 10,
+                                    solidity: 0.2,
+                                  },
+                                },
+                                type: "histogram",
+                              },
+                            ],
+                            mesh3d: [
+                              {
+                                colorbar: { outlinewidth: 0, ticks: "" },
+                                type: "mesh3d",
+                              },
+                            ],
+                            parcoords: [
+                              {
+                                line: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                type: "parcoords",
+                              },
+                            ],
+                            pie: [{ automargin: true, type: "pie" }],
+                            scatter3d: [
+                              {
+                                line: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                marker: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                type: "scatter3d",
+                              },
+                            ],
+                            scattercarpet: [
+                              {
+                                marker: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                type: "scattercarpet",
+                              },
+                            ],
+                            scattergeo: [
+                              {
+                                marker: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                type: "scattergeo",
+                              },
+                            ],
+                            scattergl: [
+                              {
+                                marker: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                type: "scattergl",
+                              },
+                            ],
+                            scattermapbox: [
+                              {
+                                marker: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                type: "scattermapbox",
+                              },
+                            ],
+                            scatterpolargl: [
+                              {
+                                marker: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                type: "scatterpolargl",
+                              },
+                            ],
+                            scatterpolar: [
+                              {
+                                marker: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                type: "scatterpolar",
+                              },
+                            ],
+                            scatter: [
+                              {
+                                fillpattern: {
+                                  fillmode: "overlay",
+                                  size: 10,
+                                  solidity: 0.2,
+                                },
+                                type: "scatter",
+                              },
+                            ],
+                            scatterternary: [
+                              {
+                                marker: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                type: "scatterternary",
+                              },
+                            ],
+                            surface: [
+                              {
+                                colorbar: { outlinewidth: 0, ticks: "" },
+                                colorscale: [
+                                  [0.0, "#0d0887"],
+                                  [0.1111111111111111, "#46039f"],
+                                  [0.2222222222222222, "#7201a8"],
+                                  [0.3333333333333333, "#9c179e"],
+                                  [0.4444444444444444, "#bd3786"],
+                                  [0.5555555555555556, "#d8576b"],
+                                  [0.6666666666666666, "#ed7953"],
+                                  [0.7777777777777778, "#fb9f3a"],
+                                  [0.8888888888888888, "#fdca26"],
+                                  [1.0, "#f0f921"],
+                                ],
+                                type: "surface",
+                              },
+                            ],
+                            table: [
+                              {
+                                cells: {
+                                  fill: { color: "#EBF0F8" },
+                                  line: { color: "white" },
+                                },
+                                header: {
+                                  fill: { color: "#C8D4E3" },
+                                  line: { color: "white" },
+                                },
+                                type: "table",
+                              },
+                            ],
+                          },
+                          layout: {
+                            annotationdefaults: {
+                              arrowcolor: "#2a3f5f",
+                              arrowhead: 0,
+                              arrowwidth: 1,
+                            },
+                            autotypenumbers: "strict",
+                            coloraxis: {
+                              colorbar: { outlinewidth: 0, ticks: "" },
+                            },
+                            colorscale: {
+                              diverging: [
+                                [0, "#8e0152"],
+                                [0.1, "#c51b7d"],
+                                [0.2, "#de77ae"],
+                                [0.3, "#f1b6da"],
+                                [0.4, "#fde0ef"],
+                                [0.5, "#f7f7f7"],
+                                [0.6, "#e6f5d0"],
+                                [0.7, "#b8e186"],
+                                [0.8, "#7fbc41"],
+                                [0.9, "#4d9221"],
+                                [1, "#276419"],
+                              ],
+                              sequential: [
+                                [0.0, "#0d0887"],
+                                [0.1111111111111111, "#46039f"],
+                                [0.2222222222222222, "#7201a8"],
+                                [0.3333333333333333, "#9c179e"],
+                                [0.4444444444444444, "#bd3786"],
+                                [0.5555555555555556, "#d8576b"],
+                                [0.6666666666666666, "#ed7953"],
+                                [0.7777777777777778, "#fb9f3a"],
+                                [0.8888888888888888, "#fdca26"],
+                                [1.0, "#f0f921"],
+                              ],
+                              sequentialminus: [
+                                [0.0, "#0d0887"],
+                                [0.1111111111111111, "#46039f"],
+                                [0.2222222222222222, "#7201a8"],
+                                [0.3333333333333333, "#9c179e"],
+                                [0.4444444444444444, "#bd3786"],
+                                [0.5555555555555556, "#d8576b"],
+                                [0.6666666666666666, "#ed7953"],
+                                [0.7777777777777778, "#fb9f3a"],
+                                [0.8888888888888888, "#fdca26"],
+                                [1.0, "#f0f921"],
+                              ],
+                            },
+                            colorway: [
+                              "#636efa",
+                              "#EF553B",
+                              "#00cc96",
+                              "#ab63fa",
+                              "#FFA15A",
+                              "#19d3f3",
+                              "#FF6692",
+                              "#B6E880",
+                              "#FF97FF",
+                              "#FECB52",
+                            ],
+                            font: { color: "#2a3f5f" },
+                            geo: {
+                              bgcolor: "white",
+                              lakecolor: "white",
+                              landcolor: "white",
+                              showlakes: true,
+                              showland: true,
+                              subunitcolor: "#C8D4E3",
+                            },
+                            hoverlabel: { align: "left" },
+                            hovermode: "closest",
+                            mapbox: { style: "light" },
+                            paper_bgcolor: "white",
+                            plot_bgcolor: "white",
+                            polar: {
+                              angularaxis: {
+                                gridcolor: "#EBF0F8",
+                                linecolor: "#EBF0F8",
+                                ticks: "",
+                              },
+                              bgcolor: "white",
+                              radialaxis: {
+                                gridcolor: "#EBF0F8",
+                                linecolor: "#EBF0F8",
+                                ticks: "",
+                              },
+                            },
+                            scene: {
+                              xaxis: {
+                                backgroundcolor: "white",
+                                gridcolor: "#DFE8F3",
+                                gridwidth: 2,
+                                linecolor: "#EBF0F8",
+                                showbackground: true,
+                                ticks: "",
+                                zerolinecolor: "#EBF0F8",
+                              },
+                              yaxis: {
+                                backgroundcolor: "white",
+                                gridcolor: "#DFE8F3",
+                                gridwidth: 2,
+                                linecolor: "#EBF0F8",
+                                showbackground: true,
+                                ticks: "",
+                                zerolinecolor: "#EBF0F8",
+                              },
+                              zaxis: {
+                                backgroundcolor: "white",
+                                gridcolor: "#DFE8F3",
+                                gridwidth: 2,
+                                linecolor: "#EBF0F8",
+                                showbackground: true,
+                                ticks: "",
+                                zerolinecolor: "#EBF0F8",
+                              },
+                            },
+                            shapedefaults: { line: { color: "#2a3f5f" } },
+                            ternary: {
+                              aaxis: {
+                                gridcolor: "#DFE8F3",
+                                linecolor: "#A2B1C6",
+                                ticks: "",
+                              },
+                              baxis: {
+                                gridcolor: "#DFE8F3",
+                                linecolor: "#A2B1C6",
+                                ticks: "",
+                              },
+                              bgcolor: "white",
+                              caxis: {
+                                gridcolor: "#DFE8F3",
+                                linecolor: "#A2B1C6",
+                                ticks: "",
+                              },
+                            },
+                            title: { x: 0.05 },
+                            xaxis: {
+                              automargin: true,
+                              gridcolor: "#EBF0F8",
+                              linecolor: "#EBF0F8",
+                              ticks: "",
+                              title: { standoff: 15 },
+                              zerolinecolor: "#EBF0F8",
+                              zerolinewidth: 2,
+                            },
+                            yaxis: {
+                              automargin: true,
+                              gridcolor: "#EBF0F8",
+                              linecolor: "#EBF0F8",
+                              ticks: "",
+                              title: { standoff: 15 },
+                              zerolinecolor: "#EBF0F8",
+                              zerolinewidth: 2,
+                            },
+                          },
+                        },
+                        xaxis: {
+                          anchor: "y",
+                          domain: [0.0, 1.0],
+                          title: { text: "Month" },
+                        },
+                        yaxis: {
+                          anchor: "x",
+                          domain: [0.0, 1.0],
+                          title: { text: "Impact Percentage (%)" },
+                          ticksuffix: "%",
+                        },
+                        legend: { title: { text: "Metric" }, tracegroupgap: 0 },
+                        title: {
+                          text: "Impact of Returns and Reverse Logistics on Sales Value",
+                        },
+                        barmode: "group",
+                      },
+                      { responsive: true },
+                    );
+                  }
+                </script>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <p class="lead">
+                Returns reduce Gross Shipped Value by an average of 29.20%
+                monthly, while Reverse Logistics Fees consume -1.11% of the
+                total Net Sales Value.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card mb-4 shadow-sm">
+        <div class="card-header">
+          <h4>
+            Marketing Spend Efficiency (ROAS) and Sales Contribution Analysis by
+            Category
+          </h4>
+        </div>
+        <div class="card-body">
+          <div class="row">
+            <div class="col-md-8">
+              <div>
+                <script>
+                  window.PlotlyConfig = { MathJaxConfig: "local" };
+                </script>
+                <script src="https://cdn.plot.ly/plotly-2.35.2.min.js">
+                  
+                </script>
+                <div
+                  id="54e1aa2c-8bc7-45a7-9133-d1c9b47e21b9"
+                  class="plotly-graph-div"
+                  style="height: 100%; width: 100%"
+                ></div>
+                <script>
+                  window.PLOTLYENV = window.PLOTLYENV || {};
+                  if (
+                    document.getElementById(
+                      "54e1aa2c-8bc7-45a7-9133-d1c9b47e21b9",
+                    )
+                  ) {
+                    Plotly.newPlot(
+                      "54e1aa2c-8bc7-45a7-9133-d1c9b47e21b9",
+                      [
+                        {
+                          customdata: [
+                            [-43.78353244463965, 37.616624327932406],
+                            [24.236474236474237, 6.836735182216266],
+                            [4.8266110012683185, 12.542387033681003],
+                            [38.818220100194345, 12.323300631608724],
+                            [-21.929408573944194, 4.621662640560091],
+                            [-1218.2822772460322, 0.0],
+                            [-5.038400306437767, 11.285462644650728],
+                            [18.633267091122548, 130.24086757082117],
+                            [-65.4732232249393, 0.0],
+                            [-3.5674368356572645, 49.06467437939854],
+                            [-2.7248874887296046, 26.2106356403504],
+                            [-18.601190105690048, 2.0950645122361045],
+                            [-79.4282326636981, 13.630629149370424],
+                            [21.037792168369933, 139.35420191765368],
+                            [2.8516073859675486, 12.305301916986117],
+                            [19.01245404548447, 27.050063553238395],
+                            [52.41209242630392, 13.624967355420083],
+                            [12.543592356687899, 193.84630580798103],
+                            [-94.42919244613873, 23.832256456484217],
+                            [-701.4327908109021, 0.0],
+                          ],
+                          hovertemplate:
+                            "\u003cb\u003e%{hovertext}\u003c\u002fb\u003e\u003cbr\u003e\u003cbr\u003eTotal Marketing Spend=%{x}\u003cbr\u003eNet Sales Value (NSV)=%{y}\u003cbr\u003eSales Contribution (%)=%{marker.size}\u003cbr\u003ecm2_margin_pct=%{customdata[0]}\u003cbr\u003eROAS=%{marker.color}\u003cextra\u003e\u003c\u002fextra\u003e",
+                          hovertext: [
+                            "accessories",
+                            "belts",
+                            "bottomwear",
+                            "casual shoes",
+                            "footwear",
+                            "fullwear",
+                            "innerwear",
+                            "jeans",
+                            "kids casual wear",
+                            "mens active wear",
+                            "mens casual wear",
+                            "null",
+                            "socks",
+                            "sweatshirts",
+                            "topwear",
+                            "unknown",
+                            "watches",
+                            "women ethnic wear",
+                            "womens casual wear",
+                            "womens western wear",
+                          ],
+                          legendgroup: "",
+                          marker: {
+                            color: [
+                              37.616624327932406, 6.836735182216266,
+                              12.542387033681003, 12.323300631608724,
+                              4.621662640560091, 0.0, 11.285462644650728,
+                              130.24086757082117, 0.0, 49.06467437939854,
+                              26.2106356403504, 2.0950645122361045,
+                              13.630629149370424, 139.35420191765368,
+                              12.305301916986117, 27.050063553238395,
+                              13.624967355420083, 193.84630580798103,
+                              23.832256456484217, 0.0,
+                            ],
+                            coloraxis: "coloraxis",
+                            size: [
+                              0.7194547508964412, 6.089876999088881e-6,
+                              33.065129327589524, 0.09248106487732305,
+                              2.6516313588472458, 0.00013370301782539425,
+                              0.10687109662782311, 0.00941539981291803,
+                              0.0012432886078653969, 0.04007464006337403,
+                              0.41175367107517064, 0.06915916566624561,
+                              0.0020179233749611824, 0.000042130420197816976,
+                              62.719412948516315, 0.10045667220178998,
+                              0.004612646220517414, 0.00002091494223368811,
+                              0.005396768410387626, 0.0006864389548320953,
+                            ],
+                            sizemode: "area",
+                            sizeref: 0.1567985323712908,
+                            symbol: "circle",
+                          },
+                          mode: "markers",
+                          name: "",
+                          orientation: "v",
+                          showlegend: false,
+                          x: [
+                            3589274.36, 167.16400000000002, 494735437.04,
+                            1408344.072, 107670789.428, 0.0, 1777149.198,
+                            13566.708, 0.0, 153279.368, 2948104.803,
+                            6194914.781, 27782.528000000002, 56.736,
+                            956517020.934, 696936.948, 63532.752, 20.248,
+                            42496.348, 0.0,
+                          ],
+                          xaxis: "x",
+                          y: [
+                            135016385.21, 1142.856, 6205163330.633,
+                            17355447.392, 497618064.979, 25091.36, 20055950.888,
+                            1766939.82, 233321.6, 7520602.279999999,
+                            77271700.821, 12978746.114, 378693.336, 7906.4,
+                            11770230731.329, 18852188.736, 865631.672, 3925.0,
+                            1012783.8640000001, 128820.48,
+                          ],
+                          yaxis: "y",
+                          type: "scatter",
+                        },
+                      ],
+                      {
+                        template: {
+                          data: {
+                            barpolar: [
+                              {
+                                marker: {
+                                  line: { color: "white", width: 0.5 },
+                                  pattern: {
+                                    fillmode: "overlay",
+                                    size: 10,
+                                    solidity: 0.2,
+                                  },
+                                },
+                                type: "barpolar",
+                              },
+                            ],
+                            bar: [
+                              {
+                                error_x: { color: "#2a3f5f" },
+                                error_y: { color: "#2a3f5f" },
+                                marker: {
+                                  line: { color: "white", width: 0.5 },
+                                  pattern: {
+                                    fillmode: "overlay",
+                                    size: 10,
+                                    solidity: 0.2,
+                                  },
+                                },
+                                type: "bar",
+                              },
+                            ],
+                            carpet: [
+                              {
+                                aaxis: {
+                                  endlinecolor: "#2a3f5f",
+                                  gridcolor: "#C8D4E3",
+                                  linecolor: "#C8D4E3",
+                                  minorgridcolor: "#C8D4E3",
+                                  startlinecolor: "#2a3f5f",
+                                },
+                                baxis: {
+                                  endlinecolor: "#2a3f5f",
+                                  gridcolor: "#C8D4E3",
+                                  linecolor: "#C8D4E3",
+                                  minorgridcolor: "#C8D4E3",
+                                  startlinecolor: "#2a3f5f",
+                                },
+                                type: "carpet",
+                              },
+                            ],
+                            choropleth: [
+                              {
+                                colorbar: { outlinewidth: 0, ticks: "" },
+                                type: "choropleth",
+                              },
+                            ],
+                            contourcarpet: [
+                              {
+                                colorbar: { outlinewidth: 0, ticks: "" },
+                                type: "contourcarpet",
+                              },
+                            ],
+                            contour: [
+                              {
+                                colorbar: { outlinewidth: 0, ticks: "" },
+                                colorscale: [
+                                  [0.0, "#0d0887"],
+                                  [0.1111111111111111, "#46039f"],
+                                  [0.2222222222222222, "#7201a8"],
+                                  [0.3333333333333333, "#9c179e"],
+                                  [0.4444444444444444, "#bd3786"],
+                                  [0.5555555555555556, "#d8576b"],
+                                  [0.6666666666666666, "#ed7953"],
+                                  [0.7777777777777778, "#fb9f3a"],
+                                  [0.8888888888888888, "#fdca26"],
+                                  [1.0, "#f0f921"],
+                                ],
+                                type: "contour",
+                              },
+                            ],
+                            heatmapgl: [
+                              {
+                                colorbar: { outlinewidth: 0, ticks: "" },
+                                colorscale: [
+                                  [0.0, "#0d0887"],
+                                  [0.1111111111111111, "#46039f"],
+                                  [0.2222222222222222, "#7201a8"],
+                                  [0.3333333333333333, "#9c179e"],
+                                  [0.4444444444444444, "#bd3786"],
+                                  [0.5555555555555556, "#d8576b"],
+                                  [0.6666666666666666, "#ed7953"],
+                                  [0.7777777777777778, "#fb9f3a"],
+                                  [0.8888888888888888, "#fdca26"],
+                                  [1.0, "#f0f921"],
+                                ],
+                                type: "heatmapgl",
+                              },
+                            ],
+                            heatmap: [
+                              {
+                                colorbar: { outlinewidth: 0, ticks: "" },
+                                colorscale: [
+                                  [0.0, "#0d0887"],
+                                  [0.1111111111111111, "#46039f"],
+                                  [0.2222222222222222, "#7201a8"],
+                                  [0.3333333333333333, "#9c179e"],
+                                  [0.4444444444444444, "#bd3786"],
+                                  [0.5555555555555556, "#d8576b"],
+                                  [0.6666666666666666, "#ed7953"],
+                                  [0.7777777777777778, "#fb9f3a"],
+                                  [0.8888888888888888, "#fdca26"],
+                                  [1.0, "#f0f921"],
+                                ],
+                                type: "heatmap",
+                              },
+                            ],
+                            histogram2dcontour: [
+                              {
+                                colorbar: { outlinewidth: 0, ticks: "" },
+                                colorscale: [
+                                  [0.0, "#0d0887"],
+                                  [0.1111111111111111, "#46039f"],
+                                  [0.2222222222222222, "#7201a8"],
+                                  [0.3333333333333333, "#9c179e"],
+                                  [0.4444444444444444, "#bd3786"],
+                                  [0.5555555555555556, "#d8576b"],
+                                  [0.6666666666666666, "#ed7953"],
+                                  [0.7777777777777778, "#fb9f3a"],
+                                  [0.8888888888888888, "#fdca26"],
+                                  [1.0, "#f0f921"],
+                                ],
+                                type: "histogram2dcontour",
+                              },
+                            ],
+                            histogram2d: [
+                              {
+                                colorbar: { outlinewidth: 0, ticks: "" },
+                                colorscale: [
+                                  [0.0, "#0d0887"],
+                                  [0.1111111111111111, "#46039f"],
+                                  [0.2222222222222222, "#7201a8"],
+                                  [0.3333333333333333, "#9c179e"],
+                                  [0.4444444444444444, "#bd3786"],
+                                  [0.5555555555555556, "#d8576b"],
+                                  [0.6666666666666666, "#ed7953"],
+                                  [0.7777777777777778, "#fb9f3a"],
+                                  [0.8888888888888888, "#fdca26"],
+                                  [1.0, "#f0f921"],
+                                ],
+                                type: "histogram2d",
+                              },
+                            ],
+                            histogram: [
+                              {
+                                marker: {
+                                  pattern: {
+                                    fillmode: "overlay",
+                                    size: 10,
+                                    solidity: 0.2,
+                                  },
+                                },
+                                type: "histogram",
+                              },
+                            ],
+                            mesh3d: [
+                              {
+                                colorbar: { outlinewidth: 0, ticks: "" },
+                                type: "mesh3d",
+                              },
+                            ],
+                            parcoords: [
+                              {
+                                line: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                type: "parcoords",
+                              },
+                            ],
+                            pie: [{ automargin: true, type: "pie" }],
+                            scatter3d: [
+                              {
+                                line: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                marker: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                type: "scatter3d",
+                              },
+                            ],
+                            scattercarpet: [
+                              {
+                                marker: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                type: "scattercarpet",
+                              },
+                            ],
+                            scattergeo: [
+                              {
+                                marker: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                type: "scattergeo",
+                              },
+                            ],
+                            scattergl: [
+                              {
+                                marker: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                type: "scattergl",
+                              },
+                            ],
+                            scattermapbox: [
+                              {
+                                marker: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                type: "scattermapbox",
+                              },
+                            ],
+                            scatterpolargl: [
+                              {
+                                marker: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                type: "scatterpolargl",
+                              },
+                            ],
+                            scatterpolar: [
+                              {
+                                marker: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                type: "scatterpolar",
+                              },
+                            ],
+                            scatter: [
+                              {
+                                fillpattern: {
+                                  fillmode: "overlay",
+                                  size: 10,
+                                  solidity: 0.2,
+                                },
+                                type: "scatter",
+                              },
+                            ],
+                            scatterternary: [
+                              {
+                                marker: {
+                                  colorbar: { outlinewidth: 0, ticks: "" },
+                                },
+                                type: "scatterternary",
+                              },
+                            ],
+                            surface: [
+                              {
+                                colorbar: { outlinewidth: 0, ticks: "" },
+                                colorscale: [
+                                  [0.0, "#0d0887"],
+                                  [0.1111111111111111, "#46039f"],
+                                  [0.2222222222222222, "#7201a8"],
+                                  [0.3333333333333333, "#9c179e"],
+                                  [0.4444444444444444, "#bd3786"],
+                                  [0.5555555555555556, "#d8576b"],
+                                  [0.6666666666666666, "#ed7953"],
+                                  [0.7777777777777778, "#fb9f3a"],
+                                  [0.8888888888888888, "#fdca26"],
+                                  [1.0, "#f0f921"],
+                                ],
+                                type: "surface",
+                              },
+                            ],
+                            table: [
+                              {
+                                cells: {
+                                  fill: { color: "#EBF0F8" },
+                                  line: { color: "white" },
+                                },
+                                header: {
+                                  fill: { color: "#C8D4E3" },
+                                  line: { color: "white" },
+                                },
+                                type: "table",
+                              },
+                            ],
+                          },
+                          layout: {
+                            annotationdefaults: {
+                              arrowcolor: "#2a3f5f",
+                              arrowhead: 0,
+                              arrowwidth: 1,
+                            },
+                            autotypenumbers: "strict",
+                            coloraxis: {
+                              colorbar: { outlinewidth: 0, ticks: "" },
+                            },
+                            colorscale: {
+                              diverging: [
+                                [0, "#8e0152"],
+                                [0.1, "#c51b7d"],
+                                [0.2, "#de77ae"],
+                                [0.3, "#f1b6da"],
+                                [0.4, "#fde0ef"],
+                                [0.5, "#f7f7f7"],
+                                [0.6, "#e6f5d0"],
+                                [0.7, "#b8e186"],
+                                [0.8, "#7fbc41"],
+                                [0.9, "#4d9221"],
+                                [1, "#276419"],
+                              ],
+                              sequential: [
+                                [0.0, "#0d0887"],
+                                [0.1111111111111111, "#46039f"],
+                                [0.2222222222222222, "#7201a8"],
+                                [0.3333333333333333, "#9c179e"],
+                                [0.4444444444444444, "#bd3786"],
+                                [0.5555555555555556, "#d8576b"],
+                                [0.6666666666666666, "#ed7953"],
+                                [0.7777777777777778, "#fb9f3a"],
+                                [0.8888888888888888, "#fdca26"],
+                                [1.0, "#f0f921"],
+                              ],
+                              sequentialminus: [
+                                [0.0, "#0d0887"],
+                                [0.1111111111111111, "#46039f"],
+                                [0.2222222222222222, "#7201a8"],
+                                [0.3333333333333333, "#9c179e"],
+                                [0.4444444444444444, "#bd3786"],
+                                [0.5555555555555556, "#d8576b"],
+                                [0.6666666666666666, "#ed7953"],
+                                [0.7777777777777778, "#fb9f3a"],
+                                [0.8888888888888888, "#fdca26"],
+                                [1.0, "#f0f921"],
+                              ],
+                            },
+                            colorway: [
+                              "#636efa",
+                              "#EF553B",
+                              "#00cc96",
+                              "#ab63fa",
+                              "#FFA15A",
+                              "#19d3f3",
+                              "#FF6692",
+                              "#B6E880",
+                              "#FF97FF",
+                              "#FECB52",
+                            ],
+                            font: { color: "#2a3f5f" },
+                            geo: {
+                              bgcolor: "white",
+                              lakecolor: "white",
+                              landcolor: "white",
+                              showlakes: true,
+                              showland: true,
+                              subunitcolor: "#C8D4E3",
+                            },
+                            hoverlabel: { align: "left" },
+                            hovermode: "closest",
+                            mapbox: { style: "light" },
+                            paper_bgcolor: "white",
+                            plot_bgcolor: "white",
+                            polar: {
+                              angularaxis: {
+                                gridcolor: "#EBF0F8",
+                                linecolor: "#EBF0F8",
+                                ticks: "",
+                              },
+                              bgcolor: "white",
+                              radialaxis: {
+                                gridcolor: "#EBF0F8",
+                                linecolor: "#EBF0F8",
+                                ticks: "",
+                              },
+                            },
+                            scene: {
+                              xaxis: {
+                                backgroundcolor: "white",
+                                gridcolor: "#DFE8F3",
+                                gridwidth: 2,
+                                linecolor: "#EBF0F8",
+                                showbackground: true,
+                                ticks: "",
+                                zerolinecolor: "#EBF0F8",
+                              },
+                              yaxis: {
+                                backgroundcolor: "white",
+                                gridcolor: "#DFE8F3",
+                                gridwidth: 2,
+                                linecolor: "#EBF0F8",
+                                showbackground: true,
+                                ticks: "",
+                                zerolinecolor: "#EBF0F8",
+                              },
+                              zaxis: {
+                                backgroundcolor: "white",
+                                gridcolor: "#DFE8F3",
+                                gridwidth: 2,
+                                linecolor: "#EBF0F8",
+                                showbackground: true,
+                                ticks: "",
+                                zerolinecolor: "#EBF0F8",
+                              },
+                            },
+                            shapedefaults: { line: { color: "#2a3f5f" } },
+                            ternary: {
+                              aaxis: {
+                                gridcolor: "#DFE8F3",
+                                linecolor: "#A2B1C6",
+                                ticks: "",
+                              },
+                              baxis: {
+                                gridcolor: "#DFE8F3",
+                                linecolor: "#A2B1C6",
+                                ticks: "",
+                              },
+                              bgcolor: "white",
+                              caxis: {
+                                gridcolor: "#DFE8F3",
+                                linecolor: "#A2B1C6",
+                                ticks: "",
+                              },
+                            },
+                            title: { x: 0.05 },
+                            xaxis: {
+                              automargin: true,
+                              gridcolor: "#EBF0F8",
+                              linecolor: "#EBF0F8",
+                              ticks: "",
+                              title: { standoff: 15 },
+                              zerolinecolor: "#EBF0F8",
+                              zerolinewidth: 2,
+                            },
+                            yaxis: {
+                              automargin: true,
+                              gridcolor: "#EBF0F8",
+                              linecolor: "#EBF0F8",
+                              ticks: "",
+                              title: { standoff: 15 },
+                              zerolinecolor: "#EBF0F8",
+                              zerolinewidth: 2,
+                            },
+                          },
+                        },
+                        xaxis: {
+                          anchor: "y",
+                          domain: [0.0, 1.0],
+                          title: { text: "Total Marketing Spend" },
+                        },
+                        yaxis: {
+                          anchor: "x",
+                          domain: [0.0, 1.0],
+                          title: { text: "Net Sales Value (NSV)" },
+                        },
+                        coloraxis: {
+                          colorbar: { title: { text: "ROAS" } },
+                          colorscale: [
+                            [0.0, "#440154"],
+                            [0.1111111111111111, "#482878"],
+                            [0.2222222222222222, "#3e4989"],
+                            [0.3333333333333333, "#31688e"],
+                            [0.4444444444444444, "#26828e"],
+                            [0.5555555555555556, "#1f9e89"],
+                            [0.6666666666666666, "#35b779"],
+                            [0.7777777777777778, "#6ece58"],
+                            [0.8888888888888888, "#b5de2b"],
+                            [1.0, "#fde725"],
+                          ],
+                        },
+                        legend: { tracegroupgap: 0, itemsizing: "constant" },
+                        title: {
+                          text: "Marketing Efficiency Matrix: NSV vs. Spend by Category",
+                        },
+                      },
+                      { responsive: true },
+                    );
+                  }
+                </script>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <p class="lead">
+                Category 'women ethnic wear' shows the highest marketing
+                efficiency with a ROAS of 193.85. The category 'topwear' is the
+                primary revenue driver, contributing 62.7% to total NSV.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+ 
